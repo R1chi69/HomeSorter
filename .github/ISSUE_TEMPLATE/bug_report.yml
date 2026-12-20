@@ -1,0 +1,43 @@
+name: Bug report / Сообщение об ошибке
+description: Report a problem with HomeSorter / Сообщить о проблеме
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please remove IP addresses, usernames and other personal data from logs before posting. Удалите IP-адреса, имена пользователей и личные данные из журналов.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions / Версии
+      description: HomeSorter, Valheim and BepInEx versions
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Game mode / Режим игры
+      options:
+        - Single player / Одиночная игра
+        - Multiplayer host / Хост
+        - Multiplayer client / Клиент сервера
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Как повторить
+      description: Describe what happened and what you expected / Что произошло и какого результата вы ожидали
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods / Другие моды
+      description: Include relevant inventory and chest mods and their versions.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log excerpt / Фрагмент журнала
+      description: Paste a relevant, redacted excerpt from BepInEx/LogOutput.log if available.
+      render: text
+
